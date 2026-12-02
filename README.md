@@ -1,6 +1,16 @@
+
 # 👋 Hi, I'm D. Vasantha Kumar
 
-### 💻 Full Stack Developer | B.Tech Information Technology
+### Full Stack Developer
+
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF9B?style=for-the-badge&logo=javascript&logoColor=323330)
+
+![React](https://img.shields.io/badge/React-Frontend-C5E6F2?style=for-the-badge&logo=react&logoColor=087EA4)
+
+![Node.js](https://img.shields.io/badge/Node.js-Backend-C9E5C5?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-C5E5C8?style=for-the-badge&logo=mongodb&logoColor=47A248)
+
 
 \<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=8AA7D8&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+MongoDB;Building+Modern+Web+Applications;Always+Learning+New+Technologies](https://readme-typing-svg.herokuapp.com?font=Poppins\&size=24\&duration=3000\&pause=1000\&color=8AA7D8\&center=true\&vCenter=true\&width=600\&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+MongoDB;Building+Modern+Web+Applications;Always+Learning+New+Technologies)" alt="Typing SVG" />
